@@ -1,4 +1,70 @@
 {
   "schema_version": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "org.wiremann.listenbrainz",
+      "name": "ListenBrainz",
+      "version": "1.0.0",
+      "source": "official",
+      "wiremann_major": 0,
+      "author": "Wiremann",
+      "description": "Scrobble listening activity to ListenBrainz.",
+      "artifacts": [
+        {
+          "wiremann_version": "0.5.0",
+          "target": "aarch64-apple-darwin",
+          "api_version": 1,
+          "abi_revision": 10,
+          "build_hash": "0x542be62267fbdc92",
+          "url": "https://github.com/wiremann/plugin_listenbrainz/releases/download/wiremann-v0.5.0-plugin-v1.0.0/plugin-1.0.0-wiremann-0.5.0-aarch64-apple-darwin.tar.gz",
+          "sha256": "d09850ce37ebbadec153c741678356c2a88c14bf744ba629bf5afb0c8932c01c"
+        },
+        {
+          "wiremann_version": "0.5.0",
+          "target": "aarch64-pc-windows-msvc",
+          "api_version": 1,
+          "abi_revision": 10,
+          "build_hash": "0x17369cde4395336a",
+          "url": "https://github.com/wiremann/plugin_listenbrainz/releases/download/wiremann-v0.5.0-plugin-v1.0.0/plugin-1.0.0-wiremann-0.5.0-aarch64-pc-windows-msvc.tar.gz",
+          "sha256": "d19b42b4ba9222dfaeda003162ff0d29ffffafe2172d3df34679bcda837c988b"
+        },
+        {
+          "wiremann_version": "0.5.0",
+          "target": "aarch64-unknown-linux-gnu",
+          "api_version": 1,
+          "abi_revision": 10,
+          "build_hash": "0x541fb22ef39fc07f",
+          "url": "https://github.com/wiremann/plugin_listenbrainz/releases/download/wiremann-v0.5.0-plugin-v1.0.0/plugin-1.0.0-wiremann-0.5.0-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "f263579707b32ed37d9038046b036cfbe8d8ffea6d89f2890dbd3936ede85e55"
+        },
+        {
+          "wiremann_version": "0.5.0",
+          "target": "x86_64-apple-darwin",
+          "api_version": 1,
+          "abi_revision": 10,
+          "build_hash": "0x8aefb4cfe4058d85",
+          "url": "https://github.com/wiremann/plugin_listenbrainz/releases/download/wiremann-v0.5.0-plugin-v1.0.0/plugin-1.0.0-wiremann-0.5.0-x86_64-apple-darwin.tar.gz",
+          "sha256": "d263466dc647e46c44e1402c1747ad02124e5a24214d1e15a7dc54410de4d4da"
+        },
+        {
+          "wiremann_version": "0.5.0",
+          "target": "x86_64-pc-windows-msvc",
+          "api_version": 1,
+          "abi_revision": 10,
+          "build_hash": "0xafa580753e655af4",
+          "url": "https://github.com/wiremann/plugin_listenbrainz/releases/download/wiremann-v0.5.0-plugin-v1.0.0/plugin-1.0.0-wiremann-0.5.0-x86_64-pc-windows-msvc.tar.gz",
+          "sha256": "ab3eb75c69f488d661d41bd9d71583d4f2ee6302b8914c4ed9b2260ac8ec731f"
+        },
+        {
+          "wiremann_version": "0.5.0",
+          "target": "x86_64-unknown-linux-gnu",
+          "api_version": 1,
+          "abi_revision": 10,
+          "build_hash": "0xbd24444a93d00e98",
+          "url": "https://github.com/wiremann/plugin_listenbrainz/releases/download/wiremann-v0.5.0-plugin-v1.0.0/plugin-1.0.0-wiremann-0.5.0-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "ce6c4d637e0ac55484b3b4e5f4731a5e716f149fa188c438dc73358c0c7e1646"
+        }
+      ]
+    }
+  ]
 }
